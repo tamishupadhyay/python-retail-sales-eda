@@ -122,7 +122,7 @@ Each question is answered in the notebook with code, a chart and a written obser
 1. Clone the repository:
 
 ```
-   git clone https://github.com/tamishupadhyay/<repo-name>.git
+   git clone https://github.com/tamishupadhyay/python-retail-sales-eda.git
    ```
 
 2. Install the dependencies:
