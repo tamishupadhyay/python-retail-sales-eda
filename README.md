@@ -143,7 +143,7 @@ Each question is answered in the notebook with code, a chart and a written obser
 
 ## Author
 
-**Tamish Upadhyay** · [LinkedIn](https://www.linkedin.com/in/tamish-upadhyay-901095141/) · [tamishupadhyay@gmail.com](mailto:tamishupadhyay@gmail.com)
+**Tamish Upadhyay** · [LinkedIn](https://www.linkedin.com/in/tamishupadhyay) · [tamishupadhyay@gmail.com](mailto:tamishupadhyay@gmail.com)
 
 ### See Also
 
